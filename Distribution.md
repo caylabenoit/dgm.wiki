@@ -12,3 +12,11 @@ To develop this application i use
 * JDK 1.8
 * Oracle 12g and PostgreSQL 9.4.1207 (both are supported)
 * Tomcat 8.0.30
+
+#Joy Framework
+This project uses a simple MVC Framework i've developped. This one (joy framework) is also available in Github and covers 
+* MVC concepts
+* REST/JSON 
+* DB abstraction layer (hibernate and other framework to manage that were too heavy and complex in my point of view :-) )
+* Taglibs
+* Other utilities
