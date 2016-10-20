@@ -14,7 +14,7 @@ To develop this application i use
 * Tomcat 8.0.30
 
 #Joy Framework
-This project uses a simple MVC Framework i've developped. This one (joy framework) is also available in Github and covers 
+This project uses a simple MVC Framework i've developped. This one (joy framework) is also [available in GitHub](https://github.com/caylabenoit/joy) and covers 
 * MVC concepts
 * REST/JSON 
 * DB abstraction layer (hibernate and other framework to manage that were too heavy and complex in my point of view :-) )
