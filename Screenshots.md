@@ -1,1 +1,1 @@
-Somes screenshots
+Some screenshots
