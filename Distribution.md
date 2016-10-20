@@ -9,5 +9,6 @@ This projects contains these directories:
 # Environment
 To develop this application i use
 * Windows 2012 R2 standard 64bit
+* JDK 1.8
 * Oracle 12g and PostgreSQL 9.4.1207 (both are supported)
 * Tomcat 8.0.30
