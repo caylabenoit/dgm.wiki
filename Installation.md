@@ -2,6 +2,7 @@
 Open an SQL client and launch the 3 provided sql scripts
 * ora_tables X.X.X.sql
 * init_first_only X.X.X.sql
+
 #Application deployment
 ##Webapp deployment 
 Copy the dgm.war file into the [...]\tomcat\webapps directory. Don't forget to delete the DGM folder & DGM.war file first to clear the cache.
@@ -22,6 +23,7 @@ Add this entry :
 
 Then ... Restart the tomcat server !
 
+#Finally
 After that you will have to 
 * Check the application parameters
 * Initialize the datamart (by importing the data through Informatica Data Quality if you have it or by directly copying your data into the landing tables).
