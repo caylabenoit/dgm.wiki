@@ -1,7 +1,7 @@
 # Languages used
 This application is developped in Java EE, Javascript and HTML5/CSS
 
-# Framework used
+# Frameworks used
 This application uses these frameworks:
 
 Java :
